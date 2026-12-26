@@ -1,116 +1,43 @@
-# Ycombinator-skill
+# Y Combinator Skills for Founders
 
-Two [Claude Code](https://claude.com/claude-code) skills for founders who want to understand what Y Combinator funds and test their own idea against it.
+Two Claude skills that help founders see what Y Combinator is funding today, and find out whether their own idea fits.
 
-| Skill | Question it answers |
-|---|---|
-| [`yc-batch-analyst`](yc-batch-analyst/SKILL.md) | What is YC funding right now, and where is it heading? |
-| [`yc-idea-auditor`](yc-idea-auditor/SKILL.md) | Does my idea fit what YC funds, and how do I make it stronger? |
+## The problem
 
-**No idea yet?** Start with `yc-batch-analyst` to see the trends. **Already have one?** Go straight to `yc-idea-auditor`.
+Many founders pick an idea on gut feeling, spend months building it, and only then learn that nobody will pay for it, that the market is crowded, or that investors aren't interested.
 
-## Install
+## The gap
 
-You need Claude Code and Python 3. Node.js is only needed for the slide deck.
+YC publishes the companies it funds, but not why it chose them. Founders are left to read through hundreds of companies and guess at the pattern. Honest feedback on an idea is also hard to get: friends are too kind, and investors rarely explain a "no".
 
-```bash
-git clone https://github.com/Mostafahassen1/Ycombinator-skill.git
-mkdir -p ~/.claude/skills
-cp -r Ycombinator-skill/yc-batch-analyst Ycombinator-skill/yc-idea-auditor ~/.claude/skills/
-pip install fastembed numpy
-```
+## How the two skills work together
 
-On Windows, run these in Git Bash.
+The first skill studies the market: what YC is funding and where it is heading. The second studies your idea: how well it fits, what is weak, and how to make it stronger. Together they take you from "what should I build?" to "is my idea ready for YC?" before you spend months building.
 
-- `fastembed` powers the search by meaning. Without it, the idea auditor falls back to keyword search.
-- The first idea audit builds a local search index, which takes a few minutes. Later audits reuse it.
-- No API key is needed for the scripts.
+## What's inside
 
-For the optional slide deck:
+### 1. YC Batch Analyst: understand what YC is funding
 
-```bash
-pip install python-pptx Pillow defusedxml lxml
-cd ~/.claude/skills/yc-batch-analyst/scripts/deck && npm install --ignore-scripts
-```
+- Reviews every company in the latest YC batch, or any batch you name.
+- Groups the companies into clear patterns, so you can see where the demand is.
+- Suggests why each company was likely accepted, based on public information.
+- Compares the batch with earlier ones to show which areas are growing and which are fading.
+- Turns the patterns into a practical guide and a presentation to help you find your own idea.
 
-The deck's text-fit check reads Windows fonts, so that check runs on Windows only.
+### 2. YC Idea Auditor: test your idea before you build it
 
-## yc-batch-analyst
+- Asks about your customer, the problem and who pays, then reviews the idea the way a YC partner would.
+- Scores it twice: would people love using it, and could it become a big company?
+- Finds similar YC companies, competitors and startups that tried the same thing and failed.
+- Points out the serious weaknesses, then proposes a stronger version of the idea.
+- Prepares you to apply, with a 90-day plan, draft application answers and the toughest interview questions.
 
-```
-/yc-batch-analyst
-/yc-batch-analyst Summer 2026
-```
+## Who it's for
 
-With no batch name, it uses the newest batch with at least 30 companies listed. That batch may still be filling up, so name an earlier one if you want a complete picture. It then:
+- Founders looking for an idea worth building
+- Founders who have an idea and want an honest opinion before investing time and money
+- Anyone preparing a YC application
 
-1. Downloads every company in the batch, plus the previous batches for comparison.
-2. Decides which companies are agentic AI, and whether each is **niche** (one field) or **general** (many fields).
-3. Groups all the companies into patterns.
-4. Gives likely reasons each one was accepted, based on public information.
-5. Compares the batch with earlier ones to show what is rising and falling.
-6. Writes a report, a tutorial for finding your own idea, and a slide deck.
+---
 
-Results are saved in `results/<batch>/`:
-
-| File | Contents |
-|---|---|
-| `00-README.md` | Reading guide |
-| `01-summary.md` | Key numbers |
-| `02-report.md` | Full report, with a website link for every company |
-| `03-classification.md` | Group, agentic type and likely reasons for each company |
-| `04-insights.md` | YC's direction and takeaways for founders |
-| `05-patterns.md` | Tutorial: 8-10 patterns, with exercises |
-| `06-patterns-deck.pptx` | The patterns as slides |
-
-## yc-idea-auditor
-
-```
-/yc-idea-auditor AI agents that handle insurance billing for dental clinics
-```
-
-1. **Asks about gaps.** It asks only about what your pitch leaves out, then shows an idea card for you to confirm. Say "quick audit" to skip the questions.
-2. **Gathers evidence.** It searches YC companies for similar ones, and looks for competitors and failed startups.
-3. **Scores the idea.** You get two scores out of 10: **Product Utility** (would people love it?) and **YC Venture Viability** (could it become a company YC wants?).
-4. **Finds the weak points.** It checks 7 fatal flaws, grades 10 criteria and stress-tests the unit economics.
-5. **Rebuilds the idea.** It proposes a stronger version and shows how the scores change.
-6. **Prepares you to apply.** You get a 90-day MVP plan, draft YC application answers and the 3 hardest interview questions.
-
-When Claude can use subagents, three of them (a skeptic, a believer and a domain expert) grade the idea separately, which makes the score more stable.
-
-The audit is saved to `results/ideas/<idea>/audit.md`, and `results/ideas/index.md` compares every idea you have audited.
-
-### How far to trust the score
-
-The scoring was backtested on 261 YC companies with their names and outcomes hidden:
-
-| Companies | Count | AUC |
-|---|---|---|
-| 2021-2022 | 60 | 0.70 |
-| 2023 | 78 | 0.79 |
-| 2024-2026 | 123 | 0.77 |
-
-AUC measures how well the score ranks successes above failures: 0.5 is a coin flip and 1.0 is perfect. So the score is a real but modest signal. For companies from 2023 on, "success" means early signs such as team size, not an exit.
-
-The full method, results and limits are in [`SKILL.md`](yc-idea-auditor/SKILL.md), and the test data is in [`evals/`](yc-idea-auditor/evals).
-
-To rerun the search tests:
-
-```bash
-python ~/.claude/skills/yc-idea-auditor/evals/run_evals.py
-python ~/.claude/skills/yc-idea-auditor/evals/run_evals.py --set heldout
-```
-
-The raw Hacker News posts used to build one test set are not included, so `evals/panel_build.py` cannot be rerun from this repo. The finished test set and its grades are included.
-
-## Limits
-
-- YC does not publish why it accepts or rejects companies. The reasons given are inferred from public information.
-- A high score does not mean YC will accept you, and a low score does not mean the idea will fail.
-- Company data comes from the unofficial [yc-oss API](https://github.com/yc-oss/api), which mirrors YC's public directory.
-
-This project is not affiliated with or endorsed by Y Combinator.
-
-## Third-party code
-
-`yc-batch-analyst/scripts/deck/office/` comes from Anthropic's `pptx` skill and is under the Apache License 2.0. See its [LICENSE.txt](yc-batch-analyst/scripts/deck/office/LICENSE.txt).
+*The scores and reasons are guidance based on public information, not a prediction of YC's decision. This project is not affiliated with Y Combinator.*
