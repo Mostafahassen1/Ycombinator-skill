@@ -1,0 +1,482 @@
+{
+ "1": {
+  "name": "Ordinary Seafood",
+  "batch": "Summer 2022",
+  "status": "Inactive",
+  "team_size": 5,
+  "top": false,
+  "success": 0
+ },
+ "2": {
+  "name": "Spoken",
+  "batch": "Summer 2021",
+  "status": "Inactive",
+  "team_size": 7,
+  "top": false,
+  "success": 0
+ },
+ "3": {
+  "name": "Invoid",
+  "batch": "Winter 2021",
+  "status": "Inactive",
+  "team_size": 15,
+  "top": false,
+  "success": 0
+ },
+ "4": {
+  "name": "Dime",
+  "batch": "Summer 2021",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "5": {
+  "name": "Sensible Biotechnologies",
+  "batch": "Summer 2021",
+  "status": "Active",
+  "team_size": 55,
+  "top": false,
+  "success": 1
+ },
+ "6": {
+  "name": "JumpWire",
+  "batch": "Winter 2022",
+  "status": "Acquired",
+  "team_size": 2,
+  "top": false,
+  "success": 1
+ },
+ "7": {
+  "name": "Pursuit",
+  "batch": "Winter 2022",
+  "status": "Inactive",
+  "team_size": 4,
+  "top": false,
+  "success": 0
+ },
+ "8": {
+  "name": "Dressd",
+  "batch": "Winter 2021",
+  "status": "Inactive",
+  "team_size": 1,
+  "top": false,
+  "success": 0
+ },
+ "9": {
+  "name": "Novig",
+  "batch": "Summer 2022",
+  "status": "Active",
+  "team_size": 55,
+  "top": false,
+  "success": 1
+ },
+ "10": {
+  "name": "Talentdrop",
+  "batch": "Summer 2021",
+  "status": "Inactive",
+  "team_size": 3,
+  "top": false,
+  "success": 0
+ },
+ "11": {
+  "name": "Charge Running",
+  "batch": "Winter 2021",
+  "status": "Inactive",
+  "team_size": 3,
+  "top": false,
+  "success": 0
+ },
+ "12": {
+  "name": "CustomerOS",
+  "batch": "Summer 2022",
+  "status": "Inactive",
+  "team_size": 10,
+  "top": false,
+  "success": 0
+ },
+ "13": {
+  "name": "Kurios",
+  "batch": "Summer 2021",
+  "status": "Inactive",
+  "team_size": 10,
+  "top": false,
+  "success": 0
+ },
+ "14": {
+  "name": "Oneleet",
+  "batch": "Summer 2022",
+  "status": "Active",
+  "team_size": 75,
+  "top": false,
+  "success": 1
+ },
+ "15": {
+  "name": "GoBuild (fka Brick)",
+  "batch": "Winter 2021",
+  "status": "Inactive",
+  "team_size": 18,
+  "top": false,
+  "success": 0
+ },
+ "16": {
+  "name": "Forage Mail",
+  "batch": "Summer 2021",
+  "status": "Inactive",
+  "team_size": 4,
+  "top": false,
+  "success": 0
+ },
+ "17": {
+  "name": "Stownest",
+  "batch": "Summer 2021",
+  "status": "Active",
+  "team_size": 80,
+  "top": false,
+  "success": 1
+ },
+ "18": {
+  "name": "Advantage Club",
+  "batch": "Summer 2021",
+  "status": "Active",
+  "team_size": 220,
+  "top": false,
+  "success": 1
+ },
+ "19": {
+  "name": "Pactima",
+  "batch": "Summer 2021",
+  "status": "Acquired",
+  "team_size": 3,
+  "top": false,
+  "success": 1
+ },
+ "20": {
+  "name": "Vessel",
+  "batch": "Winter 2022",
+  "status": "Inactive",
+  "team_size": 5,
+  "top": false,
+  "success": 0
+ },
+ "21": {
+  "name": "Lunatic",
+  "batch": "Winter 2021",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "22": {
+  "name": "MedMe Health",
+  "batch": "Winter 2021",
+  "status": "Active",
+  "team_size": 60,
+  "top": false,
+  "success": 1
+ },
+ "23": {
+  "name": "Wabi",
+  "batch": "Summer 2021",
+  "status": "Inactive",
+  "team_size": 3,
+  "top": false,
+  "success": 0
+ },
+ "24": {
+  "name": "Courtyard.io",
+  "batch": "Winter 2022",
+  "status": "Active",
+  "team_size": 90,
+  "top": false,
+  "success": 1
+ },
+ "25": {
+  "name": "Sendo",
+  "batch": "Winter 2022",
+  "status": "Inactive",
+  "team_size": 1,
+  "top": false,
+  "success": 0
+ },
+ "26": {
+  "name": "Coderhouse",
+  "batch": "Winter 2021",
+  "status": "Active",
+  "team_size": 70,
+  "top": false,
+  "success": 1
+ },
+ "27": {
+  "name": "Perfekto",
+  "batch": "Summer 2021",
+  "status": "Inactive",
+  "team_size": 33,
+  "top": false,
+  "success": 0
+ },
+ "28": {
+  "name": "Howdy.com",
+  "batch": "Winter 2021",
+  "status": "Active",
+  "team_size": 140,
+  "top": false,
+  "success": 1
+ },
+ "29": {
+  "name": "Proper",
+  "batch": "Winter 2022",
+  "status": "Acquired",
+  "team_size": 10,
+  "top": false,
+  "success": 1
+ },
+ "30": {
+  "name": "Finley",
+  "batch": "Winter 2021",
+  "status": "Acquired",
+  "team_size": 32,
+  "top": false,
+  "success": 1
+ },
+ "31": {
+  "name": "Clinikally",
+  "batch": "Summer 2022",
+  "status": "Active",
+  "team_size": 125,
+  "top": false,
+  "success": 1
+ },
+ "32": {
+  "name": "Castia",
+  "batch": "Winter 2022",
+  "status": "Inactive",
+  "team_size": 50,
+  "top": false,
+  "success": 0
+ },
+ "33": {
+  "name": "Buzzle",
+  "batch": "Summer 2021",
+  "status": "Inactive",
+  "team_size": 3,
+  "top": false,
+  "success": 0
+ },
+ "34": {
+  "name": "inai",
+  "batch": "Summer 2021",
+  "status": "Acquired",
+  "team_size": 14,
+  "top": false,
+  "success": 1
+ },
+ "35": {
+  "name": "Awari",
+  "batch": "Winter 2021",
+  "status": "Acquired",
+  "team_size": 35,
+  "top": false,
+  "success": 1
+ },
+ "36": {
+  "name": "Yummy",
+  "batch": "Summer 2021",
+  "status": "Active",
+  "team_size": 260,
+  "top": false,
+  "success": 1
+ },
+ "37": {
+  "name": "OneStopKitchen",
+  "batch": "Summer 2021",
+  "status": "Inactive",
+  "team_size": 10,
+  "top": false,
+  "success": 0
+ },
+ "38": {
+  "name": "Chowdeck",
+  "batch": "Summer 2022",
+  "status": "Active",
+  "team_size": 103,
+  "top": false,
+  "success": 1
+ },
+ "39": {
+  "name": "Stacksi",
+  "batch": "Winter 2021",
+  "status": "Acquired",
+  "team_size": 4,
+  "top": false,
+  "success": 1
+ },
+ "40": {
+  "name": "Nino Foods",
+  "batch": "Summer 2021",
+  "status": "Inactive",
+  "team_size": 250,
+  "top": false,
+  "success": 0
+ },
+ "41": {
+  "name": "Stepful",
+  "batch": "Summer 2021",
+  "status": "Active",
+  "team_size": 100,
+  "top": false,
+  "success": 1
+ },
+ "42": {
+  "name": "Railbird",
+  "batch": "Winter 2022",
+  "status": "Acquired",
+  "team_size": 8,
+  "top": false,
+  "success": 1
+ },
+ "43": {
+  "name": "AvairSense",
+  "batch": "Winter 2022",
+  "status": "Inactive",
+  "team_size": 14,
+  "top": false,
+  "success": 0
+ },
+ "44": {
+  "name": "Slingshot",
+  "batch": "Summer 2022",
+  "status": "Acquired",
+  "team_size": 4,
+  "top": false,
+  "success": 1
+ },
+ "45": {
+  "name": "Cherry Recommends",
+  "batch": "Winter 2022",
+  "status": "Inactive",
+  "team_size": 6,
+  "top": false,
+  "success": 0
+ },
+ "46": {
+  "name": "Moonshot Brands",
+  "batch": "Winter 2021",
+  "status": "Inactive",
+  "team_size": 35,
+  "top": false,
+  "success": 0
+ },
+ "47": {
+  "name": "Bifrost",
+  "batch": "Winter 2022",
+  "status": "Inactive",
+  "team_size": 4,
+  "top": false,
+  "success": 0
+ },
+ "48": {
+  "name": "Numida",
+  "batch": "Winter 2022",
+  "status": "Active",
+  "team_size": 115,
+  "top": false,
+  "success": 1
+ },
+ "49": {
+  "name": "Drivingforce",
+  "batch": "Winter 2022",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "50": {
+  "name": "Gridware",
+  "batch": "Winter 2021",
+  "status": "Active",
+  "team_size": 125,
+  "top": false,
+  "success": 1
+ },
+ "51": {
+  "name": "Cypher",
+  "batch": "Winter 2022",
+  "status": "Acquired",
+  "team_size": 12,
+  "top": false,
+  "success": 1
+ },
+ "52": {
+  "name": "Novatr",
+  "batch": "Summer 2021",
+  "status": "Active",
+  "team_size": 180,
+  "top": false,
+  "success": 1
+ },
+ "53": {
+  "name": "Anakin",
+  "batch": "Summer 2021",
+  "status": "Active",
+  "team_size": 70,
+  "top": false,
+  "success": 1
+ },
+ "54": {
+  "name": "Arengu",
+  "batch": "Summer 2021",
+  "status": "Acquired",
+  "team_size": 10,
+  "top": false,
+  "success": 1
+ },
+ "55": {
+  "name": "Almond",
+  "batch": "Summer 2022",
+  "status": "Inactive",
+  "team_size": 8,
+  "top": false,
+  "success": 0
+ },
+ "56": {
+  "name": "Z1",
+  "batch": "Winter 2021",
+  "status": "Active",
+  "team_size": 80,
+  "top": false,
+  "success": 1
+ },
+ "57": {
+  "name": "Ole",
+  "batch": "Winter 2022",
+  "status": "Inactive",
+  "team_size": 10,
+  "top": false,
+  "success": 0
+ },
+ "58": {
+  "name": "Hypercontext",
+  "batch": "Summer 2021",
+  "status": "Inactive",
+  "team_size": 15,
+  "top": false,
+  "success": 0
+ },
+ "59": {
+  "name": "Grai",
+  "batch": "Summer 2022",
+  "status": "Inactive",
+  "team_size": 3,
+  "top": false,
+  "success": 0
+ },
+ "60": {
+  "name": "Orbillion Bio",
+  "batch": "Winter 2021",
+  "status": "Acquired",
+  "team_size": 7,
+  "top": false,
+  "success": 1
+ }
+}

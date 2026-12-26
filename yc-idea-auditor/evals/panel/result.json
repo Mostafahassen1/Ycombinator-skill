@@ -1,0 +1,76 @@
+{
+ "set_a": {
+  "n": 96,
+  "ai_baseline": 0.6743478260869565,
+  "graders": {
+   "skeptic": [
+    0.9191304347826087,
+    0.9354347826086956
+   ],
+   "believer": [
+    0.9123913043478261,
+    0.9310869565217391
+   ],
+   "expert": [
+    0.912608695652174,
+    0.9356521739130435
+   ]
+  },
+  "panel_matrix": 0.9297826086956522,
+  "panel_fit": 0.9417391304347826
+ },
+ "consistency": {
+  "skeptic": {
+   "mean_diff": 0.0,
+   "within_0.5": 1.0,
+   "fit_mean_diff": 0.0,
+   "identical_grades": 1.0
+  },
+  "believer": {
+   "mean_diff": 0.0,
+   "within_0.5": 1.0,
+   "fit_mean_diff": 0.0,
+   "identical_grades": 1.0
+  },
+  "expert": {
+   "mean_diff": 0.0588235294117647,
+   "within_0.5": 0.9,
+   "fit_mean_diff": 0.0,
+   "identical_grades": 0.9
+  }
+ },
+ "agreement": {
+  "skeptic-believer": {
+   "spearman": 0.8862611399562242,
+   "exact": 0.69140625
+  },
+  "skeptic-expert": {
+   "spearman": 0.9080272975354508,
+   "exact": 0.7877604166666666
+  },
+  "believer-expert": {
+   "spearman": 0.9252211534544567,
+   "exact": 0.80859375
+  }
+ },
+ "set_b": {
+  "n": 123,
+  "single": 0.729841374752148,
+  "graders": {
+   "skeptic": [
+    0.6827495042961005,
+    0.7301718440185063
+   ],
+   "believer": [
+    0.6698612029081296,
+    0.7501652346331791
+   ],
+   "expert": [
+    0.6577990746860541,
+    0.7309980171844018
+   ]
+  },
+  "panel_matrix": 0.7024124256444151,
+  "panel_fit": 0.7478519497686715
+ }
+}

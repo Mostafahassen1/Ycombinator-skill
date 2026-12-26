@@ -1,0 +1,14 @@
+[
+  {"idea": "Listen to recorded customer calls and coach salespeople on what to do better", "must": "sales,calls,reps", "expect": ["Fabius"]},
+  {"idea": "One dashboard for a company's cash across all its banks", "must": "treasury,bank,banks,cash", "expect": ["Jutsoo"]},
+  {"idea": "AI that reads customer feedback and tells the product team what to build next", "must": "product,feedback", "expect": ["Inari"]},
+  {"idea": "Serving real-time voice and speech models that stream continuously", "must": "inference,streaming,speech,voice", "expect": [".Wave"]},
+  {"idea": "Let employees in many countries pick their own perks and benefits", "must": "benefits,perks", "expect": ["Happl"]},
+  {"idea": "Rewrite company wikis and docs so LLMs understand them better", "must": "documentation,docs,knowledge", "expect": ["RefineTrain AI"]},
+  {"idea": "Snap a photo of something you own and it gets listed for sale with a price", "must": "sell,selling,resale,listing,listings", "expect": ["SellRaze"]},
+  {"idea": "Background job queue for Python apps built on Postgres", "must": "task,tasks,queue,jobs,postgres,postgresql", "expect": ["Hyrex"]},
+  {"idea": "An autonomous agent that runs a business's paid ads to hit growth targets", "must": "marketing,ads,growth", "expect": ["Sprites"]},
+  {"idea": "AI that finds candidates and emails them for you like a recruiter", "must": "recruiter,recruiting,candidate,candidates,hiring", "expect": ["Serra"]},
+  {"idea": "Automate patient intake and billing paperwork for specialty medical clinics", "must": "clinic,clinics,intake,rcm,billing", "expect": ["Entropy"]},
+  {"idea": "All-you-can-read manga for a monthly fee", "must": "manga,comic,comics", "expect": ["Omoi (formerly Azuki)"]}
+]

@@ -1,0 +1,532 @@
+{
+ "1": {
+  "src": "yc",
+  "ref": "Quippy",
+  "dup_of": null
+ },
+ "2": {
+  "src": "yc",
+  "ref": "Kashikoi",
+  "dup_of": null
+ },
+ "3": {
+  "src": "nonyc",
+  "ref": "Vicinae \u2013 A native, Raycast-compatible launcher for Linux",
+  "dup_of": null
+ },
+ "4": {
+  "src": "nonyc",
+  "ref": "Wordllama \u2013 Things you can do with the token embeddings of a",
+  "dup_of": null
+ },
+ "5": {
+  "src": "nonyc",
+  "ref": "DataFuel.dev \u2013 Turn websites into LLM-ready data",
+  "dup_of": null
+ },
+ "6": {
+  "src": "yc",
+  "ref": "Miniswap",
+  "dup_of": null
+ },
+ "7": {
+  "src": "nonyc",
+  "ref": "Autoresearch@home",
+  "dup_of": "Autoresearch@home"
+ },
+ "8": {
+  "src": "yc",
+  "ref": "Crunched",
+  "dup_of": null
+ },
+ "9": {
+  "src": "yc",
+  "ref": "Lapel",
+  "dup_of": "Lapel"
+ },
+ "10": {
+  "src": "nonyc",
+  "ref": "Extension to filter LLM written articles",
+  "dup_of": null
+ },
+ "11": {
+  "src": "yc",
+  "ref": "TectoAI",
+  "dup_of": null
+ },
+ "12": {
+  "src": "nonyc",
+  "ref": "Oxyde \u2013 Pydantic-native async ORM with a Rust core",
+  "dup_of": null
+ },
+ "13": {
+  "src": "nonyc",
+  "ref": "Pulse 2.0 \u2013 Live co-listening rooms where anyone can be a DJ",
+  "dup_of": null
+ },
+ "14": {
+  "src": "nonyc",
+  "ref": "OpenFreeMap \u2013 Open-Source Map Hosting",
+  "dup_of": null
+ },
+ "15": {
+  "src": "yc",
+  "ref": "Apolink",
+  "dup_of": null
+ },
+ "16": {
+  "src": "yc",
+  "ref": "ReJot",
+  "dup_of": null
+ },
+ "17": {
+  "src": "nonyc",
+  "ref": "Spikelog \u2013 A simple metrics service for scripts, cron jobs, ",
+  "dup_of": null
+ },
+ "18": {
+  "src": "yc",
+  "ref": "Andy AI",
+  "dup_of": null
+ },
+ "19": {
+  "src": "yc",
+  "ref": "Probo",
+  "dup_of": null
+ },
+ "20": {
+  "src": "yc",
+  "ref": "Saudara AI",
+  "dup_of": "Saudara AI"
+ },
+ "21": {
+  "src": "nonyc",
+  "ref": "Open-sourcing our text-to-CAD app",
+  "dup_of": "Open-sourcing our text-to-CAD app"
+ },
+ "22": {
+  "src": "nonyc",
+  "ref": "I built Magiclip \u2013 an all-in-one AI studio",
+  "dup_of": null
+ },
+ "23": {
+  "src": "yc",
+  "ref": "Cora",
+  "dup_of": null
+ },
+ "24": {
+  "src": "nonyc",
+  "ref": "Iteratively Building Virtual Creatures in Minecraft",
+  "dup_of": null
+ },
+ "25": {
+  "src": "yc",
+  "ref": "Mastra",
+  "dup_of": null
+ },
+ "26": {
+  "src": "yc",
+  "ref": "Labric",
+  "dup_of": null
+ },
+ "27": {
+  "src": "nonyc",
+  "ref": "Spot \u2013 Simple, cross-platform, reactive desktop GUI toolkit ",
+  "dup_of": null
+ },
+ "28": {
+  "src": "nonyc",
+  "ref": "QuickBEAM \u2013 run JavaScript as supervised Erlang/OTP processe",
+  "dup_of": null
+ },
+ "29": {
+  "src": "nonyc",
+  "ref": "Scipress.io \u2013 a Markdown writing platform like Notion Medium",
+  "dup_of": null
+ },
+ "30": {
+  "src": "nonyc",
+  "ref": "Graphiti \u2013 LLM-Powered Temporal Knowledge Graphs",
+  "dup_of": null
+ },
+ "31": {
+  "src": "yc",
+  "ref": "Fleetline",
+  "dup_of": null
+ },
+ "32": {
+  "src": "nonyc",
+  "ref": "peerd \u2013 AI agent harness that runs entirely in your browser",
+  "dup_of": null
+ },
+ "33": {
+  "src": "yc",
+  "ref": "nao Labs",
+  "dup_of": null
+ },
+ "34": {
+  "src": "yc",
+  "ref": "Arini",
+  "dup_of": null
+ },
+ "35": {
+  "src": "nonyc",
+  "ref": "Jampack \u2013 Optimizes static websites as a post-processing ste",
+  "dup_of": null
+ },
+ "36": {
+  "src": "yc",
+  "ref": "Capitol AI",
+  "dup_of": null
+ },
+ "37": {
+  "src": "nonyc",
+  "ref": "Hacker News on a train station-style flip board",
+  "dup_of": null
+ },
+ "38": {
+  "src": "yc",
+  "ref": "Labric",
+  "dup_of": "Labric"
+ },
+ "39": {
+  "src": "yc",
+  "ref": "TectoAI",
+  "dup_of": "TectoAI"
+ },
+ "40": {
+  "src": "yc",
+  "ref": "RunLocal AI",
+  "dup_of": null
+ },
+ "41": {
+  "src": "yc",
+  "ref": "CoArena",
+  "dup_of": null
+ },
+ "42": {
+  "src": "yc",
+  "ref": "Experiential Labs",
+  "dup_of": null
+ },
+ "43": {
+  "src": "nonyc",
+  "ref": "Dish: A lightweight HTTP and TCP socket monitoring tool writ",
+  "dup_of": null
+ },
+ "44": {
+  "src": "nonyc",
+  "ref": "Runner \u2013 the anti-vibe coding agent",
+  "dup_of": null
+ },
+ "45": {
+  "src": "yc",
+  "ref": "Avoice",
+  "dup_of": null
+ },
+ "46": {
+  "src": "nonyc",
+  "ref": "Time travel debugging AI for more reliable vibe coding",
+  "dup_of": null
+ },
+ "47": {
+  "src": "yc",
+  "ref": "Shielded",
+  "dup_of": null
+ },
+ "48": {
+  "src": "nonyc",
+  "ref": "Yoink AI \u2013 macOS AI app that edits directly in any textfield",
+  "dup_of": null
+ },
+ "49": {
+  "src": "nonyc",
+  "ref": "Proton Drive for Linux",
+  "dup_of": null
+ },
+ "50": {
+  "src": "yc",
+  "ref": "Cuckoo Labs",
+  "dup_of": null
+ },
+ "51": {
+  "src": "nonyc",
+  "ref": "Screenshot to Reactjs and Tailwindcss",
+  "dup_of": null
+ },
+ "52": {
+  "src": "yc",
+  "ref": "Saudara AI",
+  "dup_of": null
+ },
+ "53": {
+  "src": "yc",
+  "ref": "Ember Robotics",
+  "dup_of": null
+ },
+ "54": {
+  "src": "nonyc",
+  "ref": "Automate your workflow in plain English",
+  "dup_of": null
+ },
+ "55": {
+  "src": "yc",
+  "ref": "Decawork",
+  "dup_of": null
+ },
+ "56": {
+  "src": "nonyc",
+  "ref": "Libredesk \u2013 Open-source customer support desk. Single binary",
+  "dup_of": null
+ },
+ "57": {
+  "src": "yc",
+  "ref": "Spherecast",
+  "dup_of": null
+ },
+ "58": {
+  "src": "yc",
+  "ref": "The Prompting Company",
+  "dup_of": null
+ },
+ "59": {
+  "src": "yc",
+  "ref": "Lapel",
+  "dup_of": null
+ },
+ "60": {
+  "src": "yc",
+  "ref": "Assembly HOA",
+  "dup_of": null
+ },
+ "61": {
+  "src": "nonyc",
+  "ref": "Accessibility Aid \u2013 Fixed Price WCAG and ADA Compliance",
+  "dup_of": null
+ },
+ "62": {
+  "src": "nonyc",
+  "ref": "Open-sourcing our text-to-CAD app",
+  "dup_of": null
+ },
+ "63": {
+  "src": "yc",
+  "ref": "Palmier",
+  "dup_of": null
+ },
+ "64": {
+  "src": "nonyc",
+  "ref": "Assertly \u2013 scriptable monitoring for infosec, IT, compliance",
+  "dup_of": null
+ },
+ "65": {
+  "src": "nonyc",
+  "ref": "V1 \u2013 An open-source starter kit for your next project",
+  "dup_of": null
+ },
+ "66": {
+  "src": "nonyc",
+  "ref": "Durable Actor Session Protocol",
+  "dup_of": null
+ },
+ "67": {
+  "src": "yc",
+  "ref": "Tenor",
+  "dup_of": null
+ },
+ "68": {
+  "src": "nonyc",
+  "ref": "Ardent, a code-first agent for non-engineering work",
+  "dup_of": "Ardent, a code-first agent for non-engineering work"
+ },
+ "69": {
+  "src": "nonyc",
+  "ref": "Ardent, a code-first agent for non-engineering work",
+  "dup_of": null
+ },
+ "70": {
+  "src": "yc",
+  "ref": "Aseon Labs",
+  "dup_of": null
+ },
+ "71": {
+  "src": "yc",
+  "ref": "CollectWise",
+  "dup_of": null
+ },
+ "72": {
+  "src": "yc",
+  "ref": "SubImage",
+  "dup_of": null
+ },
+ "73": {
+  "src": "nonyc",
+  "ref": "Ariadne \u2013 A Rust implementation of aperiodic cryptography",
+  "dup_of": null
+ },
+ "74": {
+  "src": "yc",
+  "ref": "Clarum",
+  "dup_of": null
+ },
+ "75": {
+  "src": "nonyc",
+  "ref": "Moji \u2013 A read-it-later app with self-organizing smart collec",
+  "dup_of": null
+ },
+ "76": {
+  "src": "nonyc",
+  "ref": "GoatDB \u2013 A lightweight, offline-first, realtime NoDB for Den",
+  "dup_of": null
+ },
+ "77": {
+  "src": "yc",
+  "ref": "Egoist Machines",
+  "dup_of": null
+ },
+ "78": {
+  "src": "nonyc",
+  "ref": "Eidos \u2013 Offline alternative to Notion",
+  "dup_of": "Eidos \u2013 Offline alternative to Notion"
+ },
+ "79": {
+  "src": "nonyc",
+  "ref": "LoomLetter \u2013 an app to organize newsletters and listen on th",
+  "dup_of": null
+ },
+ "80": {
+  "src": "yc",
+  "ref": "OneGrep",
+  "dup_of": null
+ },
+ "81": {
+  "src": "nonyc",
+  "ref": "Claude Code skills that build complete Godot games",
+  "dup_of": null
+ },
+ "82": {
+  "src": "yc",
+  "ref": "NOSO LABS",
+  "dup_of": null
+ },
+ "83": {
+  "src": "nonyc",
+  "ref": "Shouldiuse.dev \u2013 Software dependency health checker",
+  "dup_of": null
+ },
+ "84": {
+  "src": "nonyc",
+  "ref": "Kando \u2013 A cross-platform pie menu for your desktop",
+  "dup_of": null
+ },
+ "85": {
+  "src": "yc",
+  "ref": "Artifact",
+  "dup_of": null
+ },
+ "86": {
+  "src": "nonyc",
+  "ref": "CLI to order groceries via reverse-engineered REWE API (Hask",
+  "dup_of": null
+ },
+ "87": {
+  "src": "nonyc",
+  "ref": "Eidos \u2013 Offline alternative to Notion",
+  "dup_of": null
+ },
+ "88": {
+  "src": "nonyc",
+  "ref": "A context-aware permission guard for Claude Code",
+  "dup_of": null
+ },
+ "89": {
+  "src": "nonyc",
+  "ref": "Autoresearch@home",
+  "dup_of": null
+ },
+ "90": {
+  "src": "yc",
+  "ref": "Verdun",
+  "dup_of": null
+ },
+ "91": {
+  "src": "yc",
+  "ref": "Allowance",
+  "dup_of": null
+ },
+ "92": {
+  "src": "yc",
+  "ref": "Superagent",
+  "dup_of": null
+ },
+ "93": {
+  "src": "yc",
+  "ref": "Palmier",
+  "dup_of": "Palmier"
+ },
+ "94": {
+  "src": "yc",
+  "ref": "Proxis",
+  "dup_of": null
+ },
+ "95": {
+  "src": "nonyc",
+  "ref": "A Chrome extension to quickly ask ChatGPT about the page you",
+  "dup_of": null
+ },
+ "96": {
+  "src": "yc",
+  "ref": "xPay",
+  "dup_of": null
+ },
+ "97": {
+  "src": "nonyc",
+  "ref": "Visual Workspace for Agents Based on Unix",
+  "dup_of": null
+ },
+ "98": {
+  "src": "nonyc",
+  "ref": "Drop-in SQS replacement based on SQLite",
+  "dup_of": null
+ },
+ "99": {
+  "src": "nonyc",
+  "ref": "OpenFreeMap \u2013 Free OpenStreetMap Vector Tile Hosting",
+  "dup_of": null
+ },
+ "100": {
+  "src": "nonyc",
+  "ref": "Gridland: make terminal apps that also run in the browser",
+  "dup_of": null
+ },
+ "101": {
+  "src": "yc",
+  "ref": "Alex",
+  "dup_of": null
+ },
+ "102": {
+  "src": "yc",
+  "ref": "Mimos",
+  "dup_of": null
+ },
+ "103": {
+  "src": "nonyc",
+  "ref": "An all in one content editor for email, push and SMS",
+  "dup_of": null
+ },
+ "104": {
+  "src": "nonyc",
+  "ref": "OpenAPPA \u2013 open-source deterministic guardrails that don't b",
+  "dup_of": null
+ },
+ "105": {
+  "src": "nonyc",
+  "ref": "V1 \u2013 An open-source starter kit for your next project",
+  "dup_of": "V1 \u2013 An open-source starter kit for your next project"
+ },
+ "106": {
+  "src": "nonyc",
+  "ref": "Peanut \u2013 A Modern Money App",
+  "dup_of": null
+ }
+}

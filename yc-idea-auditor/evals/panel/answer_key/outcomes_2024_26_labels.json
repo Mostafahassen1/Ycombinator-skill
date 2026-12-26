@@ -1,0 +1,986 @@
+{
+ "1": {
+  "name": "Fileforge",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 3,
+  "top": false,
+  "success": 0
+ },
+ "2": {
+  "name": "Beyond Reach Labs",
+  "batch": "Winter 2026",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "3": {
+  "name": "Conduit",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "4": {
+  "name": "Driver",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "5": {
+  "name": "Spott",
+  "batch": "Winter 2025",
+  "status": "Active",
+  "team_size": 50,
+  "top": false,
+  "success": 1
+ },
+ "6": {
+  "name": "FINNY AI",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 35,
+  "top": false,
+  "success": 1
+ },
+ "7": {
+  "name": "Quary",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "8": {
+  "name": "Ember",
+  "batch": "Fall 2024",
+  "status": "Active",
+  "team_size": 25,
+  "top": false,
+  "success": 1
+ },
+ "9": {
+  "name": "Revyl",
+  "batch": "Fall 2024",
+  "status": "Active",
+  "team_size": 16,
+  "top": false,
+  "success": 1
+ },
+ "10": {
+  "name": "Vulcan Technologies",
+  "batch": "Summer 2025",
+  "status": "Active",
+  "team_size": 17,
+  "top": false,
+  "success": 1
+ },
+ "11": {
+  "name": "ComplyDo",
+  "batch": "Fall 2025",
+  "status": "Active",
+  "team_size": 17,
+  "top": false,
+  "success": 1
+ },
+ "12": {
+  "name": "Forge Automation",
+  "batch": "Winter 2025",
+  "status": "Active",
+  "team_size": 21,
+  "top": false,
+  "success": 1
+ },
+ "13": {
+  "name": "Merlin AI",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 19,
+  "top": false,
+  "success": 1
+ },
+ "14": {
+  "name": "Lantern",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 3,
+  "top": false,
+  "success": 0
+ },
+ "15": {
+  "name": "Clearly AI",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 17,
+  "top": false,
+  "success": 1
+ },
+ "16": {
+  "name": "Garage",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 35,
+  "top": false,
+  "success": 1
+ },
+ "17": {
+  "name": "Cleva",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 30,
+  "top": false,
+  "success": 1
+ },
+ "18": {
+  "name": "KERNEL",
+  "batch": "Summer 2025",
+  "status": "Active",
+  "team_size": 22,
+  "top": false,
+  "success": 1
+ },
+ "19": {
+  "name": "Wordware",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "20": {
+  "name": "crmCopilot",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "21": {
+  "name": "Corgi Insurance",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 250,
+  "top": false,
+  "success": 1
+ },
+ "22": {
+  "name": "FurtherAI",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 36,
+  "top": false,
+  "success": 1
+ },
+ "23": {
+  "name": "GETASAP",
+  "batch": "Summer 2025",
+  "status": "Active",
+  "team_size": 30,
+  "top": false,
+  "success": 1
+ },
+ "24": {
+  "name": "Mercura",
+  "batch": "Winter 2025",
+  "status": "Active",
+  "team_size": 20,
+  "top": false,
+  "success": 1
+ },
+ "25": {
+  "name": "Toolify",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "26": {
+  "name": "Ndea",
+  "batch": "Winter 2026",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "27": {
+  "name": "No Logo",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "28": {
+  "name": "Spur",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "29": {
+  "name": "Arini",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 17,
+  "top": false,
+  "success": 1
+ },
+ "30": {
+  "name": "Saturn",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 18,
+  "top": false,
+  "success": 1
+ },
+ "31": {
+  "name": "Human Archive",
+  "batch": "Winter 2026",
+  "status": "Active",
+  "team_size": 100,
+  "top": false,
+  "success": 1
+ },
+ "32": {
+  "name": "Pocket",
+  "batch": "Winter 2026",
+  "status": "Active",
+  "team_size": 35,
+  "top": false,
+  "success": 1
+ },
+ "33": {
+  "name": "Harper",
+  "batch": "Winter 2025",
+  "status": "Active",
+  "team_size": 25,
+  "top": false,
+  "success": 1
+ },
+ "34": {
+  "name": "Oddpool",
+  "batch": "Spring 2026",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "35": {
+  "name": "Mendral",
+  "batch": "Winter 2026",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "36": {
+  "name": "Guardian RF",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "37": {
+  "name": "TectoAI",
+  "batch": "Summer 2025",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "38": {
+  "name": "Tesseral",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 5,
+  "top": false,
+  "success": 0
+ },
+ "39": {
+  "name": "Tandem",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 22,
+  "top": false,
+  "success": 1
+ },
+ "40": {
+  "name": "Anthrogen",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "41": {
+  "name": "Kyten Technologies",
+  "batch": "Winter 2026",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "42": {
+  "name": "Open",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 21,
+  "top": false,
+  "success": 1
+ },
+ "43": {
+  "name": "Lumona",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 1,
+  "top": false,
+  "success": 0
+ },
+ "44": {
+  "name": "Zaymo",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 18,
+  "top": false,
+  "success": 1
+ },
+ "45": {
+  "name": "CodeAnt AI",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 25,
+  "top": false,
+  "success": 1
+ },
+ "46": {
+  "name": "Artificial Societies",
+  "batch": "Winter 2025",
+  "status": "Active",
+  "team_size": 18,
+  "top": false,
+  "success": 1
+ },
+ "47": {
+  "name": "Weave",
+  "batch": "Winter 2025",
+  "status": "Active",
+  "team_size": 16,
+  "top": false,
+  "success": 1
+ },
+ "48": {
+  "name": "Mastra",
+  "batch": "Winter 2025",
+  "status": "Active",
+  "team_size": 30,
+  "top": false,
+  "success": 1
+ },
+ "49": {
+  "name": "Isengard Industries Inc",
+  "batch": "Summer 2026",
+  "status": "Active",
+  "team_size": 30,
+  "top": false,
+  "success": 1
+ },
+ "50": {
+  "name": "Kastle",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "51": {
+  "name": "Celest",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 1,
+  "top": false,
+  "success": 0
+ },
+ "52": {
+  "name": "Bolna AI",
+  "batch": "Fall 2025",
+  "status": "Active",
+  "team_size": 21,
+  "top": false,
+  "success": 1
+ },
+ "53": {
+  "name": "SalesPatriot",
+  "batch": "Winter 2025",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "54": {
+  "name": "Tamarind Bio",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 20,
+  "top": false,
+  "success": 1
+ },
+ "55": {
+  "name": "Lilac Labs",
+  "batch": "Summer 2024",
+  "status": "Inactive",
+  "team_size": 4,
+  "top": false,
+  "success": 0
+ },
+ "56": {
+  "name": "mdhub",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 25,
+  "top": false,
+  "success": 1
+ },
+ "57": {
+  "name": "Kanava AI",
+  "batch": "Spring 2025",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "58": {
+  "name": "Invaria",
+  "batch": "Summer 2024",
+  "status": "Inactive",
+  "team_size": 3,
+  "top": false,
+  "success": 0
+ },
+ "59": {
+  "name": "autarc",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 30,
+  "top": false,
+  "success": 1
+ },
+ "60": {
+  "name": "Astro Mechanica",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 52,
+  "top": false,
+  "success": 1
+ },
+ "61": {
+  "name": "Greenboard",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 35,
+  "top": false,
+  "success": 1
+ },
+ "62": {
+  "name": "Sunflower",
+  "batch": "Summer 2026",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "63": {
+  "name": "Thorntale",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "64": {
+  "name": "Conntour",
+  "batch": "Winter 2025",
+  "status": "Active",
+  "team_size": 20,
+  "top": false,
+  "success": 1
+ },
+ "65": {
+  "name": "Flai",
+  "batch": "Summer 2025",
+  "status": "Active",
+  "team_size": 40,
+  "top": false,
+  "success": 1
+ },
+ "66": {
+  "name": "Lexi",
+  "batch": "Fall 2025",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "67": {
+  "name": "Contrario",
+  "batch": "Winter 2025",
+  "status": "Active",
+  "team_size": 20,
+  "top": false,
+  "success": 1
+ },
+ "68": {
+  "name": "Glimmer",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "69": {
+  "name": "Greptile",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 35,
+  "top": false,
+  "success": 1
+ },
+ "70": {
+  "name": "Delineate",
+  "batch": "Winter 2025",
+  "status": "Active",
+  "team_size": 20,
+  "top": false,
+  "success": 1
+ },
+ "71": {
+  "name": "Pre",
+  "batch": "Summer 2024",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "72": {
+  "name": "Icarus",
+  "batch": "Fall 2025",
+  "status": "Active",
+  "team_size": 50,
+  "top": false,
+  "success": 1
+ },
+ "73": {
+  "name": "Wuri",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 7,
+  "top": false,
+  "success": 0
+ },
+ "74": {
+  "name": "Henry",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 20,
+  "top": false,
+  "success": 1
+ },
+ "75": {
+  "name": "OffDeal",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 25,
+  "top": false,
+  "success": 1
+ },
+ "76": {
+  "name": "Momentic",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 18,
+  "top": false,
+  "success": 1
+ },
+ "77": {
+  "name": "Preloop",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "78": {
+  "name": "Wafer",
+  "batch": "Summer 2025",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "79": {
+  "name": "F2",
+  "batch": "Summer 2025",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "80": {
+  "name": "Crustdata",
+  "batch": "Fall 2024",
+  "status": "Active",
+  "team_size": 30,
+  "top": false,
+  "success": 1
+ },
+ "81": {
+  "name": "Miden",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 19,
+  "top": false,
+  "success": 1
+ },
+ "82": {
+  "name": "Rovr",
+  "batch": "Fall 2025",
+  "status": "Inactive",
+  "team_size": 3,
+  "top": false,
+  "success": 0
+ },
+ "83": {
+  "name": "ClaimSorted",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 50,
+  "top": false,
+  "success": 1
+ },
+ "84": {
+  "name": "Uplane",
+  "batch": "Fall 2025",
+  "status": "Active",
+  "team_size": 26,
+  "top": false,
+  "success": 1
+ },
+ "85": {
+  "name": "Arva AI",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 20,
+  "top": false,
+  "success": 1
+ },
+ "86": {
+  "name": "Coasts",
+  "batch": "Fall 2025",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "87": {
+  "name": "Oway",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 16,
+  "top": false,
+  "success": 1
+ },
+ "88": {
+  "name": "Blume Benefits",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 3,
+  "top": false,
+  "success": 0
+ },
+ "89": {
+  "name": "Triply",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 18,
+  "top": false,
+  "success": 1
+ },
+ "90": {
+  "name": "SureBright",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "team_size": 35,
+  "top": false,
+  "success": 1
+ },
+ "91": {
+  "name": "General Learning",
+  "batch": "Fall 2024",
+  "status": "Active",
+  "team_size": 35,
+  "top": false,
+  "success": 1
+ },
+ "92": {
+  "name": "Legora",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 900,
+  "top": false,
+  "success": 1
+ },
+ "93": {
+  "name": "Clarion",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 16,
+  "top": false,
+  "success": 1
+ },
+ "94": {
+  "name": "Artisan",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 50,
+  "top": false,
+  "success": 1
+ },
+ "95": {
+  "name": "Brickanta",
+  "batch": "Fall 2025",
+  "status": "Active",
+  "team_size": 25,
+  "top": false,
+  "success": 1
+ },
+ "96": {
+  "name": "Stacksync",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 34,
+  "top": false,
+  "success": 1
+ },
+ "97": {
+  "name": "Beglaubigt.de",
+  "batch": "Fall 2024",
+  "status": "Active",
+  "team_size": 30,
+  "top": false,
+  "success": 1
+ },
+ "98": {
+  "name": "Ticket Wallet",
+  "batch": "Spring 2025",
+  "status": "Active",
+  "team_size": 20,
+  "top": false,
+  "success": 1
+ },
+ "99": {
+  "name": "Toothy AI",
+  "batch": "Winter 2025",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "100": {
+  "name": "Mango Health",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "101": {
+  "name": "Altrina",
+  "batch": "Winter 2025",
+  "status": "Inactive",
+  "team_size": 4,
+  "top": false,
+  "success": 0
+ },
+ "102": {
+  "name": "Baseline AI",
+  "batch": "Summer 2024",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "103": {
+  "name": "Flyflow",
+  "batch": "Summer 2024",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "104": {
+  "name": "Alex",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 30,
+  "top": false,
+  "success": 1
+ },
+ "105": {
+  "name": "9 Mothers",
+  "batch": "Spring 2026",
+  "status": "Active",
+  "team_size": 19,
+  "top": false,
+  "success": 1
+ },
+ "106": {
+  "name": "Ubicloud",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "107": {
+  "name": "DGI Apparel",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 4,
+  "top": false,
+  "success": 0
+ },
+ "108": {
+  "name": "Dome",
+  "batch": "Fall 2025",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "109": {
+  "name": "Caucus",
+  "batch": "Spring 2025",
+  "status": "Inactive",
+  "team_size": 3,
+  "top": false,
+  "success": 0
+ },
+ "110": {
+  "name": "Tusk",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 4,
+  "top": false,
+  "success": 0
+ },
+ "111": {
+  "name": "RadMate AI",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "112": {
+  "name": "Healia",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "113": {
+  "name": "throxy",
+  "batch": "Spring 2025",
+  "status": "Active",
+  "team_size": 55,
+  "top": false,
+  "success": 1
+ },
+ "114": {
+  "name": "Q2Q",
+  "batch": "Winter 2026",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "115": {
+  "name": "Parallel",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "116": {
+  "name": "Reducto",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 30,
+  "top": false,
+  "success": 1
+ },
+ "117": {
+  "name": "Vela",
+  "batch": "Winter 2026",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "118": {
+  "name": "Salvy",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 27,
+  "top": false,
+  "success": 1
+ },
+ "119": {
+  "name": "Cekura",
+  "batch": "Fall 2024",
+  "status": "Active",
+  "team_size": 15,
+  "top": false,
+  "success": 1
+ },
+ "120": {
+  "name": "Selera Medical",
+  "batch": "Winter 2024",
+  "status": "Inactive",
+  "team_size": 2,
+  "top": false,
+  "success": 0
+ },
+ "121": {
+  "name": "Respan",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 20,
+  "top": false,
+  "success": 1
+ },
+ "122": {
+  "name": "HUD",
+  "batch": "Winter 2025",
+  "status": "Active",
+  "team_size": 24,
+  "top": false,
+  "success": 1
+ },
+ "123": {
+  "name": "Gumloop",
+  "batch": "Winter 2024",
+  "status": "Active",
+  "team_size": 44,
+  "top": false,
+  "success": 1
+ }
+}
